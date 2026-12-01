@@ -1,0 +1,12 @@
+# Compiled binaries & object files
+main
+a.out
+*.o
+*.out
+
+# CMake build folder
+build/
+
+# macOS & IDE files
+.DS_Store
+.vscode/
